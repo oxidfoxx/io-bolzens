@@ -1,5 +1,5 @@
 <?php
-//date_default_timezone_set('Asia/Irkutsk');
+date_default_timezone_set('Asia/Irkutsk');
 session_start();
 if (empty($_SESSION['user_id']) || empty($_SESSION['is_baker'])) {
     header('Location: auth.php'); exit;

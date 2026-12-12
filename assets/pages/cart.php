@@ -130,7 +130,7 @@ require_once '../includes/header.php';
 
             <!-- Установка часового пояса и вычисление текущего времени -->
             <?php
-            //date_default_timezone_set('Asia/Irkutsk');
+            date_default_timezone_set('Asia/Irkutsk');
             $currentHour = (int)date('H');
             $currentMinute = (int)date('i');
             ?>

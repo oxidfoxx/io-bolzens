@@ -95,6 +95,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         
     } else {
         header('Content-Type: text/html; charset=utf-8');
-        die("Неверный email или пароль");
+        echo "<script>alert('Неверный email или пароль. Попробуйте снова.'); window.history.back();</script>";
     }
 }

@@ -123,7 +123,7 @@ if (empty($orderItems)) {
 $pickupHour = isset($_POST['pickup_hour']) ? (int)$_POST['pickup_hour'] : 12;
 $pickupMinute = isset($_POST['pickup_minute']) ? (int)$_POST['pickup_minute'] : 0;
 
-//date_default_timezone_set('Asia/Irkutsk');
+date_default_timezone_set('Asia/Irkutsk');
 $pickupDate = date('Y-m-d');
 $pickupTimeString = sprintf('%s %02d:%02d:00', $pickupDate, $pickupHour, $pickupMinute);
 
