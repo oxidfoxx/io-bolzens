@@ -147,3 +147,37 @@ form {
     background: url(../images/reg/pass-show.svg) 0 0 no-repeat;
     cursor: pointer;
 }
+
+@media (max-width: 1050px) {
+
+    form {
+        gap: 10px;
+    }
+
+    .user-form {
+        gap: 30px;
+        padding: 30px 30px;
+    }
+
+    .form-header {
+        font-size: 36px;
+    }
+
+    .form-group input {
+        font-size: 18px;
+        padding: 15px 20px;
+    }
+
+    .password-control {
+        right: 20px;
+    }
+
+    .reg-link, .auth-link {
+        text-align: center;
+    }
+
+    .user-form .submit-btn {
+        font-size: 26px;
+        margin-top: 10px;
+    }
+}

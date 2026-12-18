@@ -35,7 +35,7 @@ if (isset($_SESSION['user_id'])) {
             </div>
 
             <div class="reg-link">
-                Нет аккаунта? <a href="reg.php">Зарегистрироваться</a>
+                Нет аккаунта? <a href="reg.php">Регистрация</a>
             </div>
             
             <button type="submit" class="submit-btn">Войти</button>
